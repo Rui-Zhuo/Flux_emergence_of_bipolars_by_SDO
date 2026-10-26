@@ -18,29 +18,33 @@ axis_point_size = 10
 # Setting horizontal plane parameters
 plane_center = (0, 0, 0)
 plane_length = 60
-plane_width = 50
-plane_color = 'gray'
+plane_width = 30
+plane_color = 'lightgray'
 plane_opacity = 1
 
 # Setting helix parameters
 helix_radius = 3
+helix_line_width = 6
 
 if wind_flag == 0:
-    helix_turns = 3
+    helix_turns = 0.6
 elif wind_flag == 1:
-    helix_turns = 5
-
-if heli_flag == 0:
-    helix_line_width = 6
-elif heli_flag == 1:
-    helix_line_width = 15
+    helix_turns = 1.2
 
 helix1_color = 'r'
-helix2_color = 'g'
-helix3_color = 'b'
 helix1_final_angle = np.pi / 3
+helix2_color = 'g'
 helix2_final_angle = np.pi
+helix3_color = 'b'
 helix3_final_angle = -np.pi / 3
+
+if heli_flag == 1:
+    helix4_color = 'orange'
+    helix4_final_angle = 0
+    helix5_color = 'yellow'
+    helix5_final_angle = np.pi * 2 / 3
+    helix6_color = 'purple'
+    helix6_final_angle = -np.pi * 2 / 3
 
 # Setting torus parameters
 torus_radius = 2.95
@@ -83,6 +87,26 @@ helix3 = create_helix(
     turns=helix_turns,
     final_angle=helix3_final_angle
 )
+if heli_flag == 1:
+    helix4 = create_helix(
+        axis_points=axis_points,
+        helix_radius=helix_radius,
+        turns=helix_turns,
+        final_angle=helix4_final_angle
+    )
+    helix5 = create_helix(
+        axis_points=axis_points,
+        helix_radius=helix_radius,
+        turns=helix_turns,
+        final_angle=helix5_final_angle
+    )
+    helix6 = create_helix(
+        axis_points=axis_points,
+        helix_radius=helix_radius,
+        turns=helix_turns,
+        final_angle=helix6_final_angle
+    )
+
 torus = create_torus(
     axis_points=axis_points,
     torus_radius=torus_radius
@@ -99,27 +123,31 @@ pl.add_mesh(torus, color=torus_color, opacity=torus_opacity, label='flux tube')
 pl.add_mesh(helix1, color=helix1_color, line_width=helix_line_width, label='field line 1')
 pl.add_mesh(helix2, color=helix2_color, line_width=helix_line_width, label='field line 2')
 pl.add_mesh(helix3, color=helix3_color, line_width=helix_line_width, label='field line 3')
+if heli_flag == 1:
+    pl.add_mesh(helix4, color=helix4_color, line_width=helix_line_width, label='field line 4')
+    pl.add_mesh(helix5, color=helix5_color, line_width=helix_line_width, label='field line 5')
+    pl.add_mesh(helix6, color=helix6_color, line_width=helix_line_width, label='field line 6')
 
 pl.camera.position = (0, 60, 24)
-pl.camera.focal_point = (0, 0, 10)
+pl.camera.focal_point = (0, 0, 14)
 
-pl.add_legend()
-pl.legend.SetBackgroundColor(0.75, 0.75, 0.75)
+# pl.add_legend()
+# pl.legend.SetBackgroundColor(0.75, 0.75, 0.75)
 
 # pl.add_axes()
 
 ####################################################################################################
 # Saving figures
-save_dir = 'E:/Research/Work/202405_solar_storm/winding/sketch/winding_vs_helicity/'
+save_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/sketch/compare_winding_helicity/'
 
 if save_or_not == 1:
     if wind_flag == 0:
-        save_name1 = 'windweak'
+        save_name1 = 'wind.weak'
     elif wind_flag == 1:
-        save_name1 = 'windstro'
+        save_name1 = 'wind.stng'
     if heli_flag == 0:
-        save_name2 = 'heliweak'
+        save_name2 = 'heli.weak'
     elif heli_flag == 1:
-        save_name2 = 'helistro'
+        save_name2 = 'heli.stng'
     pl.screenshot(save_dir + save_name1 + '_' +  save_name2 + '.png')
     pl.export_html(save_dir + save_name1 + '_' + save_name2 + '.html')

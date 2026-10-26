@@ -1,16 +1,15 @@
 from utils_sketch_draw import *
 
 save_or_not = 1
-plot_scenario = 'em' # [ex] pre-existing; [em] emerging; [bd] braiding
+plot_scenario = 'bd' # [ex] pre-existing; [em] emerging; [bd] braiding
 
 ####################################################################################################
 # Setting axis parameters
 if plot_scenario == 'em':
-    axis_center = (2, 0, 0)
     axis_radius = 16
 else:
-    axis_center = (0, 0, 0)
     axis_radius = 14
+axis_center = (0, 0, 0)
 axis_angle_range = (-np.pi/5, np.pi)
 axis_num_points = 500
 axis_color = 'y'
@@ -20,13 +19,12 @@ axis_point_size = 10
 # Setting horizontal plane parameters
 plane_center = (0, 0, 0)
 plane_length = 60
-plane_width = 50
-plane_color = 'gray'
+plane_width = 30
+plane_color = 'lightgray'
 plane_opacity = 1
 
 # Setting helix parameters
 helix_radius = 3
-helix_turns = 3
 helix_line_width = 6
 
 helix1_final_angle = np.pi / 3
@@ -68,17 +66,17 @@ plane = create_horizontal_plane(
 # Defining axis segment for plot
 if plot_scenario == 'ex':
     axis_ex = axis_points
-    helix_turns_ex = 3
+    helix_turns_ex = 1.2
 elif plot_scenario == 'em':
     axis_ex = axis_points[int(axis_num_points/4):]
     axis_em = axis_points[:int(axis_num_points/4)]
-    helix_turns_ex = 3
-    helix_turns_em = 1
-    axis_center = (-2, 0, 0)
-    axis_radius = 16
+    helix_turns_ex = 1
+    helix_turns_em = 0.2
+    # axis_center = (-2, 0, 0)
+    # axis_radius = 16
 elif plot_scenario == 'bd':
     axis_ex = axis_points
-    helix_turns_ex = 2.5
+    helix_turns_ex = 0.8
 
 ####################################################################################################
 # Creating existing part of the tube
@@ -149,16 +147,17 @@ if plot_scenario == 'em':
     pl.add_mesh(helix3_em, color=helix3_color_em, line_width=helix_line_width, label='field line 3\'')
 
 pl.camera.position = (0, 60, 24)
-pl.camera.focal_point = (0, 0, 10)
+pl.camera.focal_point = (0, 0, 14)
 
-pl.add_legend()
-pl.legend.SetBackgroundColor(0.75, 0.75, 0.75)
+# pl.add_legend()
+# pl.legend.SetBackgroundColor(0.75, 0.75, 0.75)
 
-# pl.add_axes()
+if plot_scenario == 'ex':
+    pl.add_axes(interactive=False, viewport=[0.6, 0.6, 1.0, 1.0])
 
 ####################################################################################################
 # Saving figures
-save_dir = 'E:/Research/Work/202405_solar_storm/winding/sketch/braid_vs_emerge/'
+save_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/sketch/compare_braid_emerge/'
 
 if save_or_not == 1:
     if plot_scenario == 'ex':

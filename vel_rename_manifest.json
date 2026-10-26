@@ -1,0 +1,1198 @@
+[
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bx_after_velocity.0p3kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bx_after_vel.0p3.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bx_after_velocity.0p5kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bx_after_vel.0p5.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bx_before_velocity.0p3kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bx_before_vel.0p3.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bx_before_velocity.0p5kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bx_before_vel.0p5.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\by_after_velocity.0p3kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\by_after_vel.0p3.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\by_after_velocity.0p5kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\by_after_vel.0p5.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\by_before_velocity.0p3kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\by_before_vel.0p3.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\by_before_velocity.0p5kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\by_before_vel.0p5.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bz_after_velocity.0p3kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bz_after_vel.0p3.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bz_after_velocity.0p5kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bz_after_vel.0p5.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bz_before_velocity.0p3kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bz_before_vel.0p3.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bz_before_velocity.0p5kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\bz_before_vel.0p5.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\divergence_after_velocity.0p3kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\divergence_after_vel.0p3.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\divergence_after_velocity.0p5kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\divergence_after_vel.0p5.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\divergence_before_velocity.0p3kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\divergence_before_vel.0p3.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\divergence_before_velocity.0p5kms.sparse.10.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\divergence_before_vel.0p5.sparse.10.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\field_clean_velocity.0p3kms.sparse.10.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\field_clean_vel.0p3.sparse.10.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\field_clean_velocity.0p5kms.sparse.10.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\field_clean_vel.0p5.sparse.10.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\field_origin_velocity.0p3kms.sparse.10.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\field_origin_vel.0p3.sparse.10.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\field_origin_velocity.0p5kms.sparse.10.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\field_origin_vel.0p5.sparse.10.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\potential_velocity.0p3kms.sparse.10.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\potential_vel.0p3.sparse.10.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\potential_velocity.0p5kms.sparse.10.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp10\\potential_vel.0p5.sparse.10.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_clean_velocity.0p3kms.sparse.25.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_clean_vel.0p3.sparse.25.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_clean_velocity.0p5kms.sparse.25.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_clean_vel.0p5.sparse.25.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_clean_velocity.1kms.sparse.25.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_clean_vel.1.sparse.25.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_origin_velocity.0p3kms.sparse.25.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_origin_vel.0p3.sparse.25.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_origin_velocity.0p5kms.sparse.25.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_origin_vel.0p5.sparse.25.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_origin_velocity.1kms.sparse.25.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\field_origin_vel.1.sparse.25.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\potential_velocity.0p3kms.sparse.25.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\potential_vel.0p3.sparse.25.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\potential_velocity.0p5kms.sparse.25.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\potential_vel.0p5.sparse.25.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\potential_velocity.1kms.sparse.25.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp25\\potential_vel.1.sparse.25.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bx_after_velocity.0p3kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bx_after_vel.0p3.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bx_after_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bx_after_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bx_before_velocity.0p3kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bx_before_vel.0p3.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bx_before_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bx_before_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\by_after_velocity.0p3kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\by_after_vel.0p3.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\by_after_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\by_after_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\by_before_velocity.0p3kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\by_before_vel.0p3.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\by_before_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\by_before_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bz_after_velocity.0p3kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bz_after_vel.0p3.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bz_after_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bz_after_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bz_before_velocity.0p3kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bz_before_vel.0p3.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bz_before_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\bz_before_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\combined_field_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\combined_field_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\correction_stats_velocity.0p5kms.sparse.3.txt",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\correction_stats_vel.0p5.sparse.3.txt"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\divergence_after_velocity.0p3kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\divergence_after_vel.0p3.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\divergence_after_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\divergence_after_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\divergence_before_velocity.0p3kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\divergence_before_vel.0p3.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\divergence_before_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\divergence_before_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_clean_velocity.0p3kms.sparse.3.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_clean_vel.0p3.sparse.3.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_clean_velocity.0p5kms.sparse.3.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_clean_vel.0p5.sparse.3.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_origin_velocity.0p3kms.sparse.3.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_origin_vel.0p3.sparse.3.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_origin_velocity.0p5kms.sparse.3.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_origin_vel.0p5.sparse.3.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_raw_velocity.0p5kms.sparse.3.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\field_raw_vel.0p5.sparse.3.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\potential_velocity.0p3kms.sparse.3.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\potential_vel.0p3.sparse.3.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\potential_velocity.0p5kms.sparse.3.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp3\\potential_vel.0p5.sparse.3.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_clean_velocity.0p3kms.sparse.5.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_clean_vel.0p3.sparse.5.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_clean_velocity.0p5kms.sparse.5.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_clean_vel.0p5.sparse.5.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_clean_velocity.1kms.sparse.5.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_clean_vel.1.sparse.5.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_origin_velocity.0p3kms.sparse.5.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_origin_vel.0p3.sparse.5.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_origin_velocity.0p5kms.sparse.5.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_origin_vel.0p5.sparse.5.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_origin_velocity.1kms.sparse.5.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\field_origin_vel.1.sparse.5.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\potential_velocity.0p3kms.sparse.5.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\potential_vel.0p3.sparse.5.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\potential_velocity.0p5kms.sparse.5.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\potential_vel.0p5.sparse.5.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\potential_velocity.1kms.sparse.5.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\dirichlet_bc\\sp5\\potential_vel.1.sparse.5.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\combined_field_velocity.0p5kms.sparse.3.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\combined_field_vel.0p5.sparse.3.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\correction_stats_velocity.0p5kms.sparse.3.txt",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\correction_stats_vel.0p5.sparse.3.txt"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\divergence_velocity.0p5kms.depth.49p68Mm.pdf",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\divergence_vel.0p5.depth.49p68Mm.pdf"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\divergence_velocity.0p5kms.depth.49p68Mm.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\divergence_vel.0p5.depth.49p68Mm.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\field_clean_velocity.0p5kms.sparse.3.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\field_clean_vel.0p5.sparse.3.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\field_components_velocity.0p5kms.depth.49p68Mm.pdf",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\field_components_vel.0p5.depth.49p68Mm.pdf"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\field_components_velocity.0p5kms.depth.49p68Mm.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\field_components_vel.0p5.depth.49p68Mm.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\potential_velocity.0p5kms.sparse.3.csv",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\potential_vel.0p5.sparse.3.csv"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_metrics_velocity.0p5kms.depth.49p68Mm.json",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_metrics_vel.0p5.depth.49p68Mm.json"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\solver_metrics_velocity.0p5kms.sparse.3.json",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\solver_metrics_vel.0p5.sparse.3.json"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\strength_angles_velocity.0p5kms.depth.49p68Mm.pdf",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\strength_angles_vel.0p5.depth.49p68Mm.pdf"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\strength_angles_velocity.0p5kms.depth.49p68Mm.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\strength_angles_vel.0p5.depth.49p68Mm.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00001.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00001.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00002.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00002.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00003.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00003.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00004.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00004.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00005.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00005.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00006.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00006.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00007.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00007.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00008.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00008.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00009.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00009.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00010.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00010.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00011.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00011.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00012.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00012.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00013.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00013.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00014.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00014.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00015.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00015.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00016.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00016.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00017.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00017.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00018.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00018.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00019.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00019.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00020.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00020.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00021.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00021.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00022.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00022.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00023.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00023.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00024.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00024.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00025.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00025.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00026.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00026.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00027.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00027.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00028.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00028.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00029.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00029.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00030.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00030.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00031.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00031.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00032.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00032.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00033.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00033.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00034.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00034.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00035.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00035.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00036.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00036.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00037.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00037.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00038.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00038.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00039.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00039.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00040.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00040.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00041.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00041.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00042.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00042.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00043.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00043.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00044.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00044.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00045.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00045.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00046.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00046.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00047.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00047.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00048.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00048.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00049.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00049.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00050.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00050.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00051.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00051.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00052.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00052.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00053.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00053.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00054.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00054.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00055.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00055.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00056.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00056.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00057.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00057.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00058.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00058.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00059.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00059.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00060.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00060.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00061.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00061.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00062.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00062.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00063.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00063.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00064.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00064.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00065.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00065.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00066.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00066.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00067.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00067.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00068.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_lower_id.1-00068.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00001.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00001.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00002.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00002.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00003.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00003.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00004.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00004.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00005.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00005.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00006.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00006.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00007.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00007.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00008.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00008.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00009.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00009.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00010.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00010.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00011.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00011.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00012.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00012.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00013.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00013.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00014.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00014.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00015.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00015.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00016.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00016.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00017.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00017.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00018.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00018.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00019.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00019.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00020.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00020.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00021.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00021.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00022.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00022.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00023.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00023.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00024.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00024.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00025.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00025.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00026.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00026.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00027.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00027.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00028.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00028.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00029.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00029.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00030.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00030.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00031.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00031.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00032.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00032.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00033.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00033.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00034.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00034.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00035.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00035.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00036.velocity.0p5kms.html",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\html\\seed_upper_id.1-00036.vel.0p5.html"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00001.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00001.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00002.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00002.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00003.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00003.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00004.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00004.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00005.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00005.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00006.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00006.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00007.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00007.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00008.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00008.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00009.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00009.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00010.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00010.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00011.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00011.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00012.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00012.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00013.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00013.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00014.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00014.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00015.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00015.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00016.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00016.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00017.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00017.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00018.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00018.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00019.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00019.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00020.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00020.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00021.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00021.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00022.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00022.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00023.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00023.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00024.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00024.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00025.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00025.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00026.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00026.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00027.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00027.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00028.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00028.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00029.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00029.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00030.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00030.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00031.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00031.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00032.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00032.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00033.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00033.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00034.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00034.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00035.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00035.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00036.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00036.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00037.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00037.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00038.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00038.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00039.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00039.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00040.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00040.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00041.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00041.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00042.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00042.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00043.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00043.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00044.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00044.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00045.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00045.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00046.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00046.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00047.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00047.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00048.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00048.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00049.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00049.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00050.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00050.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00051.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00051.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00052.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00052.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00053.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00053.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00054.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00054.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00055.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00055.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00056.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00056.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00057.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00057.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00058.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00058.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00059.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00059.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00060.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00060.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00061.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00061.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00062.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00062.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00063.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00063.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00064.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00064.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00065.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00065.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00066.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00066.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00067.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00067.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00068.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_lower_id.1-00068.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00001.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00001.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00002.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00002.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00003.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00003.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00004.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00004.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00005.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00005.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00006.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00006.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00007.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00007.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00008.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00008.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00009.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00009.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00010.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00010.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00011.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00011.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00012.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00012.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00013.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00013.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00014.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00014.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00015.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00015.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00016.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00016.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00017.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00017.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00018.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00018.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00019.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00019.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00020.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00020.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00021.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00021.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00022.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00022.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00023.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00023.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00024.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00024.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00025.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00025.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00026.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00026.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00027.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00027.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00028.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00028.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00029.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00029.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00030.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00030.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00031.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00031.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00032.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00032.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00033.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00033.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00034.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00034.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00035.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00035.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00036.velocity.0p5kms.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\seed_points\\png\\seed_upper_id.1-00036.vel.0p5.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\divergence_velocity.0p5kms.depth.49p68Mm.pdf",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\divergence_vel.0p5.depth.49p68Mm.pdf"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\divergence_velocity.0p5kms.depth.49p68Mm.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\divergence_vel.0p5.depth.49p68Mm.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\field_components_velocity.0p5kms.depth.49p68Mm.pdf",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\field_components_vel.0p5.depth.49p68Mm.pdf"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\field_components_velocity.0p5kms.depth.49p68Mm.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\field_components_vel.0p5.depth.49p68Mm.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\slice_metrics_velocity.0p5kms.depth.49p68Mm.json",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\slice_metrics_vel.0p5.depth.49p68Mm.json"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\strength_angles_velocity.0p5kms.depth.49p68Mm.pdf",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\strength_angles_vel.0p5.depth.49p68Mm.pdf"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\strength_angles_velocity.0p5kms.depth.49p68Mm.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_234916_533128\\strength_angles_vel.0p5.depth.49p68Mm.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\divergence_velocity.0p5kms.depth.49p68Mm.pdf",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\divergence_vel.0p5.depth.49p68Mm.pdf"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\divergence_velocity.0p5kms.depth.49p68Mm.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\divergence_vel.0p5.depth.49p68Mm.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\field_components_velocity.0p5kms.depth.49p68Mm.pdf",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\field_components_vel.0p5.depth.49p68Mm.pdf"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\field_components_velocity.0p5kms.depth.49p68Mm.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\field_components_vel.0p5.depth.49p68Mm.png"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\slice_metrics_velocity.0p5kms.depth.49p68Mm.json",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\slice_metrics_vel.0p5.depth.49p68Mm.json"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\strength_angles_velocity.0p5kms.depth.49p68Mm.pdf",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\strength_angles_vel.0p5.depth.49p68Mm.pdf"
+  },
+  {
+    "Source": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\strength_angles_velocity.0p5kms.depth.49p68Mm.png",
+    "Target": "E:\\Research\\Work\\Flux_emergence_of_bipolars_by_SDO\\reconstruction\\de-divergence\\mixed_bc\\sp3\\slice_z046_20260926_235445_070768\\strength_angles_vel.0p5.depth.49p68Mm.png"
+  }
+]

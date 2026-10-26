@@ -106,17 +106,18 @@ def get_flare_data(startDate, endDate, noaa_number):
 
 def plot_figure(date_times, wind, hel, windBraid, helBraid, \
     wind_int, hel_int, windBraid_int, helBraid_int, \
-    cme_time_lst, cme_type_lst, flare_time_lst, flare_type_lst):
+    cme_time_lst, cme_type_lst, flare_time_lst, flare_type_lst, \
+    plot_mode=1):
     
     cme_color_map = {
         'C': 'orange',
-        'O': 'red',
+        'O': 'purple',
         'R': 'black',
         'ER': 'black'
     }
     flare_color_map = {
-        'M': 'blue',
-        'X': 'purple'
+        'M': 'cyan',
+        'X': 'green'
     }
 
     def plot_event_lines(ax, event_type, time_lst, type_lst, color_map, linestyle='--'):
@@ -139,83 +140,135 @@ def plot_figure(date_times, wind, hel, windBraid, helBraid, \
     m_flare_count = sum(1 for t in flare_type_lst if t and t.startswith('M'))
     x_flare_count = sum(1 for t in flare_type_lst if t and t.startswith('X'))
     
-    plt.figure(figsize=(8,7))
     plt.rcParams.update({'font.size': 14})
     xmin = np.min(date_times)
     xmax = np.max(date_times)
 
-    # ax1 = plt.subplot(4,1,1)
-    # plt.plot(date_times, helBraid, label='braid')
-    # plt.plot(date_times, hel-helBraid, label='emerge')
-    # plt.plot(date_times, hel, label='total')
-    # # plt.xticks([])
-    # plt.xlim([xmin, xmax])
-    # plt.ylabel(r'$\frac{dH}{dt} [G^2 km^4/s]$')
-    # # plt.yscale('symlog')
-    # plot_event_lines(ax1, 'cme', cme_time_lst, cme_type_lst, cme_color_map)
-    # plot_event_lines(ax1, 'flare', flare_time_lst, flare_type_lst, flare_color_map)
-    # date_format = mdates.DateFormatter('%m-%d-%H')
-    # ax1.xaxis.set_major_formatter(date_format)
+    if plot_mode == 0: 
+        plt.figure(figsize=(8,7))
+        
+        ax1 = plt.subplot(4,1,1)
+        plt.plot(date_times, helBraid, label='braid')
+        plt.plot(date_times, hel-helBraid, label='emerge')
+        plt.plot(date_times, hel, label='total')
+        # plt.xticks([])
+        plt.xlim([xmin, xmax])
+        plt.ylabel(r'$\frac{dH}{dt} [G^2 km^4/s]$')
+        # plt.yscale('symlog')
+        plot_event_lines(ax1, 'cme', cme_time_lst, cme_type_lst, cme_color_map)
+        plot_event_lines(ax1, 'flare', flare_time_lst, flare_type_lst, flare_color_map)
+        date_format = mdates.DateFormatter('%m-%d-%H')
+        ax1.xaxis.set_major_formatter(date_format)
 
-    # ax2 = plt.subplot(4,1,2, sharex=ax1)
-    # plt.plot(date_times, windBraid, label='braid')
-    # plt.plot(date_times, wind-windBraid, label='emerge')
-    # plt.plot(date_times, wind, label='total')
-    # # plt.xticks([])
-    # plt.xlim([xmin, xmax])
-    # plt.ylabel(r'$\frac{dL}{dt} [km^4/s]$')
-    # # plt.yscale('symlog')
-    # plot_event_lines(ax2, 'cme', cme_time_lst, cme_type_lst, cme_color_map)
-    # plot_event_lines(ax2, 'flare', flare_time_lst, flare_type_lst, flare_color_map)
+        ax2 = plt.subplot(4,1,2, sharex=ax1)
+        plt.plot(date_times, windBraid, label='braid')
+        plt.plot(date_times, wind-windBraid, label='emerge')
+        plt.plot(date_times, wind, label='total')
+        # plt.xticks([])
+        plt.xlim([xmin, xmax])
+        plt.ylabel(r'$\frac{dL}{dt} [km^4/s]$')
+        # plt.yscale('symlog')
+        plot_event_lines(ax2, 'cme', cme_time_lst, cme_type_lst, cme_color_map)
+        plot_event_lines(ax2, 'flare', flare_time_lst, flare_type_lst, flare_color_map)
 
-    # ax3 = plt.subplot(4,1,3, sharex=ax1)
-    # plt.plot(date_times, helBraid_int, label='braid')
-    # plt.plot(date_times, hel_int-helBraid_int, label='emerge')
-    # plt.plot(date_times, hel_int, label='total')
-    # # plt.xticks([])
-    # plt.xlim([xmin, xmax])
-    # plt.ylabel(r'$H [G^2 km^4]$')
-    # plt.yscale('symlog')
-    # plot_event_lines(ax3, 'cme', cme_time_lst, cme_type_lst, cme_color_map)
-    # plot_event_lines(ax3, 'flare', flare_time_lst, flare_type_lst, flare_color_map)
+        ax3 = plt.subplot(4,1,3, sharex=ax1)
+        plt.plot(date_times, helBraid_int, label='braid')
+        plt.plot(date_times, hel_int-helBraid_int, label='emerge')
+        plt.plot(date_times, hel_int, label='total')
+        # plt.xticks([])
+        plt.xlim([xmin, xmax])
+        plt.ylabel(r'$H [G^2 km^4]$')
+        plt.yscale('symlog')
+        plot_event_lines(ax3, 'cme', cme_time_lst, cme_type_lst, cme_color_map)
+        plot_event_lines(ax3, 'flare', flare_time_lst, flare_type_lst, flare_color_map)
 
-    # ax4 = plt.subplot(4,1,4, sharex=ax1)
-    ax4 = plt.subplot(1,1,1)
-    plt.hlines(y=0, xmin=xmin, xmax=xmax, colors='gray')
-    plt.plot(date_times, windBraid_int, color='blue', label=r'$L_{braid}$')
-    plt.plot(date_times, wind_int-windBraid_int, color='green', label=r'$L_{emerge}$')
-    plt.plot(date_times, wind_int, color='black', label=r'$L$')
-    # plt.legend(prop={'size': 12})
-    plt.xlim([xmin, xmax])
-    plt.xlabel('Date')
-    plt.ylabel(r'Winding Accumulation [km$^4$]')
-    # plt.yscale('symlog')
-    plot_event_lines(ax4, 'cme', cme_time_lst, cme_type_lst, cme_color_map, linestyle = '--')
-    plot_event_lines(ax4, 'flare', flare_time_lst, flare_type_lst, flare_color_map, linestyle = ':')
-    date_format = mdates.DateFormatter('%m-%d')
-    plt.gca().xaxis.set_major_formatter(date_format)
-    
-    # Add legend for events
-    legend_elements = [
-        Line2D([0], [0], color='blue', lw=2, label=r'$L_{braid}$'),
-        Line2D([0], [0], color='green', lw=2, label=r'$L_{emerge}$'),
-        Line2D([0], [0], color='black', lw=2, label=r'$L$'),
-        Line2D([0], [0], color='orange', lw=2, label=f'C-class CME ({c_cme_count})', linestyle='--'),
-        Line2D([0], [0], color='red', lw=2, label=f'O-class CME ({o_cme_count})', linestyle='--'),
-        # Line2D([0], [0], color='black', lw=2, label=f'R/ER-class CME ({r_er_cme_count})', linestyle='--'),
-        # Line2D([0], [0], color='blue', lw=2, label=f'M-class Flare ({m_flare_count})', linestyle='--'),
-        Line2D([0], [0], color='purple', lw=2, label=f'X-class Flare ({x_flare_count})', linestyle=':')
-    ]
-    # ax1.legend(handles=legend_elements, loc='upper center', bbox_to_anchor=(0.5, 1.3), ncol=5, prop={'size': 12})
-    ax4.legend(handles=legend_elements, loc='upper left', ncol=1, prop={'size': 12})
+        ax4 = plt.subplot(4,1,4, sharex=ax1)
+        plt.hlines(y=0, xmin=xmin, xmax=xmax, colors='gray')
+        plt.plot(date_times, windBraid_int, color='blue', label=r'$L_{braid}$')
+        plt.plot(date_times, wind_int-windBraid_int, color='green', label=r'$L_{emerge}$')
+        plt.plot(date_times, wind_int, color='black', label=r'$L$')
+        # plt.legend(prop={'size': 12})
+        plt.xlim([xmin, xmax])
+        plt.xlabel('Date')
+        plt.ylabel(r'Winding Accumulation [km$^4$]')
+        plt.yscale('symlog')
+        plot_event_lines(ax4, 'cme', cme_time_lst, cme_type_lst, cme_color_map, linestyle = '--')
+        plot_event_lines(ax4, 'flare', flare_time_lst, flare_type_lst, flare_color_map, linestyle = ':')
+        date_format = mdates.DateFormatter('%m-%d')
+        plt.gca().xaxis.set_major_formatter(date_format)
+        
+        # Add legend for events
+        legend_elements = [
+            Line2D([0], [0], color='blue', lw=2, label=r'$L_{braid}$'),
+            Line2D([0], [0], color='green', lw=2, label=r'$L_{emerge}$'),
+            Line2D([0], [0], color='black', lw=2, label=r'$L$'),
+            Line2D([0], [0], color='orange', lw=2, label=f'C-class CME ({c_cme_count})', linestyle='--'),
+            Line2D([0], [0], color='red', lw=2, label=f'O-class CME ({o_cme_count})', linestyle='--'),
+            Line2D([0], [0], color='black', lw=2, label=f'R/ER-class CME ({r_er_cme_count})', linestyle='--'),
+            Line2D([0], [0], color='blue', lw=2, label=f'M-class Flare ({m_flare_count})', linestyle='--'),
+            Line2D([0], [0], color='purple', lw=2, label=f'X-class Flare ({x_flare_count})', linestyle=':')
+        ]
+        ax1.legend(handles=legend_elements, loc='upper center', bbox_to_anchor=(0.5, 1.3), ncol=5, prop={'size': 12})
+
+    elif plot_mode == 1:
+        fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(10, 6))
+
+        ax1.plot(date_times, hel_int, color='black', label=r'$H$', lw=2)
+        ax1.plot(date_times, hel_int-helBraid_int, color='red', label=r'$H_{\rm emerge}$', lw=2)
+        ax1.plot(date_times, helBraid_int, color='blue', label=r'$H_{\rm braid}$', lw=2)
+        
+        ax1.set_xlim([xmin, xmax])
+        # ax1.set_xlabel('Date', fontsize=12)
+        ax1.set_ylabel(r'$H$ [G$^2$ km$^4$]', fontsize=12)
+        date_format = mdates.DateFormatter('%m-%d')
+        # ax1.xaxis.set_major_formatter(date_format)
+        ax1.set_xticklabels([])
+        ax1.grid(alpha=0.3)
+        
+        plot_event_lines(ax1, 'cme', cme_time_lst, cme_type_lst, cme_color_map, linestyle='--')
+        plot_event_lines(ax1, 'flare', flare_time_lst, flare_type_lst, flare_color_map, linestyle='--')
+
+        legend_elements = [
+            Line2D([0], [0], color='black', lw=2, label=r'$H$'),
+            Line2D([0], [0], color='red', lw=2, label=r'$H_{\rm emerge}$'),
+            Line2D([0], [0], color='blue', lw=2, label=r'$H_{\rm braid}$'),
+            Line2D([0], [0], color='orange', lw=2, linestyle='--', label=f'CME (C-class)'),
+            Line2D([0], [0], color='purple', lw=2, linestyle='--', label=f'CME (O-class)'),
+            Line2D([0], [0], color='green', lw=2, linestyle='--', label=f'Flare (X-class)'),
+        ]
+        ax1.legend(handles=legend_elements, loc='upper left', ncol=1, fontsize=9, frameon=False)
+        
+        ax2.plot(date_times, wind_int, color='black', label=r'$L$', lw=2)
+        ax2.plot(date_times, wind_int-windBraid_int, color='red', label=r'$L_{\rm emerge}$', lw=2)
+        ax2.plot(date_times, windBraid_int, color='blue', label=r'$L_{\rm braid}$', lw=2)
+        
+        ax2.set_xlim([xmin, xmax])
+        ax2.set_xlabel('Date', fontsize=12)
+        ax2.set_ylabel(r'$L$ [km$^4$]', fontsize=12)
+        ax2.xaxis.set_major_formatter(date_format)
+        ax2.grid(alpha=0.3)
+        
+        plot_event_lines(ax2, 'cme', cme_time_lst, cme_type_lst, cme_color_map, linestyle='--')
+        plot_event_lines(ax2, 'flare', flare_time_lst, flare_type_lst, flare_color_map, linestyle='--')
+
+        legend_elements = [
+            Line2D([0], [0], color='black', lw=2, label=r'$L$'),
+            Line2D([0], [0], color='red', lw=2, label=r'$L_{\rm emerge}$'),
+            Line2D([0], [0], color='blue', lw=2, label=r'$L_{\rm braid}$'),
+            Line2D([0], [0], color='orange', lw=2, linestyle='--', label=f'CME (C-class)'),
+            Line2D([0], [0], color='purple', lw=2, linestyle='--', label=f'CME (O-class)'),
+            Line2D([0], [0], color='green', lw=2, linestyle='--', label=f'Flare (X-class)'),
+        ]
+        ax2.legend(handles=legend_elements, loc='upper left', ncol=1, fontsize=9, frameon=False)
 
     # plt.subplots_adjust(hspace=0.05)
 
+    plt.tight_layout()
     plt.show()
     return
 
 ## Reading data
-file_dir = 'E:/Research/Work/202405_solar_storm/helicity/run_3/'
+file_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/topology/ARTop/run_3/'
 rate_file = 'raw_series.csv'
 accum_file = 'accum.csv'
 start_time = datetime(2024, 5, 4, 0, 0, 0)
@@ -264,6 +317,7 @@ for flare in flare_data:
 ## Plotting figure
 plot_figure(date_times, wind, hel, windBraid, helBraid, \
     wind_int, hel_int, windBraid_int, helBraid_int, \
-    cme_time_lst, cme_type_lst, flare_time_lst, flare_type_lst)
+    cme_time_lst, cme_type_lst, flare_time_lst, flare_type_lst, \
+    plot_mode=1)
 
 db
