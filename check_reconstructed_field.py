@@ -1,7 +1,7 @@
 import pyvista as pv
 import numpy as np
 import pandas as pd
-import pyfits as py
+from astropy.io import fits as py
 import matplotlib.pyplot as plt
 import plotly.graph_objects as go
 from mpl_toolkits.mplot3d import Axes3D

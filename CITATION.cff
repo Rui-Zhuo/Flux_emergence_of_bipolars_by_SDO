@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the associated article when using this work."
+title: "Subsurface Magnetic Connectivity in Super Active Region 13664"
+type: software
+authors:
+  - family-names: Zhuo
+    given-names: Rui
+repository-code: "https://github.com/Rui-Zhuo/Flux_emergence_of_bipolars_by_SDO"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zhuo
+      given-names: Rui
+    - family-names: He
+      given-names: Jiansen
+    - family-names: Hou
+      given-names: Chuanpeng
+    - family-names: Yang
+      given-names: Liping
+  title: "Subsurface Magnetic Connectivity of Multiple Bipolar Pairs in Super Active Region 13664: Evidence for a Coherent Multiarched Flux System"
+  journal: "The Astrophysical Journal Letters"
+  volume: "1013"
+  start: "L5"
+  year: 2026
+  doi: "10.3847/2041-8213/aec135"

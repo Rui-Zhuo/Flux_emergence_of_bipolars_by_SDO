@@ -2,7 +2,7 @@
 
 Run this file directly after editing the settings below. The full-volume
 correction metric uses a ratio of integrals, never a mean of pointwise ratios.
-The original backward-difference divergence with abs(dz) is retained.
+Backward differences use signed coordinate spacings.
 """
 from __future__ import annotations
 

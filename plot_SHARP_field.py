@@ -9,7 +9,7 @@ SHARP_num = 11149
 
 Br_dir = f'E:/Research/Data/SDO/HMI/SHARP/AR{NOAA_num}/'
 Dop_dir = 'E:/Research/Data/SDO/HMI/SHARP/Dopplergram/'
-save_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/HMI_field/Doppler/distrib/'
+save_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/HMI_field/Doppler/distrib/'
 
 if not os.path.exists(save_dir):
     os.makedirs(save_dir)

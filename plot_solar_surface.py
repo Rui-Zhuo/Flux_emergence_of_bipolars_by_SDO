@@ -106,7 +106,7 @@ def show_hmi_texture(img_path):
 
 # 主运行
 fits_file = r"E:/Research/Data/SDO/HMI/Synoptic/hmi.Synoptic_Mr.2284.fits"
-png_file = r'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/reconstruction/hmi_texture.png'
+png_file = r'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/reconstruction/hmi_texture.png'
 png_file = save_hmi_texture(
     fits_file,
     png_file,

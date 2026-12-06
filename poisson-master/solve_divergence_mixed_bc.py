@@ -33,14 +33,15 @@ from scipy.fft import dst, idst
 from scipy.linalg import eigh_tridiagonal
 
 
-# Local settings. This solver intentionally uses the original abs(dz) operator.
-DATA_ROOT = Path("E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/reconstruction/de-divergence")
+# Local settings; coordinate spacings retain their signs.
+DATA_ROOT = Path("E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/reconstruction/de-divergence")
 VELOCITY = "0.5"
 SPARSE = 3
 SPEED_TAG = VELOCITY.replace(".", "p")
 INPUT_FILE = DATA_ROOT / "dirichlet_bc" / f"sp{SPARSE}" / f"field_raw_vel.{SPEED_TAG}.sparse.{SPARSE}.csv"
 OUTPUT_PARENT = DATA_ROOT / "mixed_bc" / f"sp{SPARSE}"
-OUTPUT_DIR = None  # None creates a new timestamped directory in OUTPUT_PARENT.
+OUTPUT_DIR = OUTPUT_PARENT  # Fixed final destination.
+OVERWRITE_OUTPUT = False  # Set True to replace these solver outputs.
 GRID_SHAPE = (257, 171, 149)
 CHUNK_SIZE = 250_000
 
@@ -164,7 +165,7 @@ def poisson_residual(
 
 
 def write_csv_chunks(path: Path, columns: dict[str, np.ndarray], chunk_size: int):
-    if path.exists():
+    if path.exists() and not OVERWRITE_OUTPUT:
         raise FileExistsError(f"Refusing to overwrite existing file: {path}")
     flattened = {name: values.reshape(-1) for name, values in columns.items()}
     total = len(next(iter(flattened.values())))
@@ -177,15 +178,15 @@ def write_csv_chunks(path: Path, columns: dict[str, np.ndarray], chunk_size: int
 def run():
     shape = GRID_SHAPE
     input_path = Path(INPUT_FILE).resolve()
-    output_dir = Path(OUTPUT_DIR) if OUTPUT_DIR is not None else OUTPUT_PARENT / f"solver_run_{datetime.now():%Y%m%d_%H%M%S_%f}"
-    output_dir.mkdir(parents=True, exist_ok=False)
+    output_dir = Path(OUTPUT_DIR)
+    output_dir.mkdir(parents=True, exist_ok=True)
 
     label = f"vel.{SPEED_TAG}.sparse.{SPARSE}"
     poisson_path = output_dir / f"potential_{label}.csv"
     result_path = output_dir / f"field_clean_{label}.csv"
     metrics_path = output_dir / f"solver_metrics_{label}.json"
     for path in (poisson_path, result_path, metrics_path):
-        if path.exists():
+        if path.exists() and not OVERWRITE_OUTPUT:
             raise FileExistsError(f"Refusing to overwrite existing file: {path}")
 
     frame, data = read_cut_field(input_path, shape)
@@ -193,7 +194,7 @@ def run():
     bx, by, bz = data["Bx_cut"], data["By_cut"], data["Bz_cut"]
     dx = float(xx[1, 0, 0] - xx[0, 0, 0])
     dy = float(yy[0, 1, 0] - yy[0, 0, 0])
-    dz = float(abs(zz[0, 0, 1] - zz[0, 0, 0]))
+    dz = float(zz[0, 0, 1] - zz[0, 0, 0])
 
     div_before = backward_divergence(bx, by, bz, dx, dy, dz)
     psi = solve_mixed_poisson(div_before, dx, dy, dz)

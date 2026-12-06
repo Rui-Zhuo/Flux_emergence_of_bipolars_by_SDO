@@ -1,7 +1,7 @@
 """Paths and filenames for the two divergence-cleaning solutions."""
 from pathlib import Path
 
-WORK_ROOT = Path("E:/Research/Work/Flux_emergence_of_bipolars_by_SDO")
+WORK_ROOT = Path("E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT")
 DATA_ROOT = WORK_ROOT / "reconstruction" / "de-divergence"
 
 

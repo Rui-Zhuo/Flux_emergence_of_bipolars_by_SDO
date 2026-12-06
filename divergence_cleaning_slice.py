@@ -1,4 +1,4 @@
-"""Requested two-row diagnostics using the original abs(dz) operator only."""
+"""Two-row field diagnostics using signed coordinate spacings."""
 import json
 from datetime import datetime
 from pathlib import Path
@@ -151,7 +151,7 @@ def run(*, data_dir, input_file=None, velocity="0.5", sparse=3, height_mm=-50.0,
     spacing = (
         coordinates[0][1] - coordinates[0][0],
         coordinates[1][1] - coordinates[1][0],
-        abs(z[1] - z[0]),
+        (z[1] - z[0]),
     )
     raw_volume = [component[INTERIOR] for component in before]
     clean_volume = [component[INTERIOR] for component in after]
@@ -171,7 +171,7 @@ def run(*, data_dir, input_file=None, velocity="0.5", sparse=3, height_mm=-50.0,
         'actual_height_Mm': float(z[index] / 1000),
         'field_floor_G': field_floor,
         'definitions': {
-            'divergence': 'backward differences, z denominator = abs(delta_z)',
+            'divergence': 'backward differences, z denominator = delta_z',
             'components': 'Br=Bz, Btheta=-By, Bphi=Bx',
             'elevation': 'atan2(Br, sqrt(Bphi^2+Btheta^2)), degrees from horizontal',
             'azimuth': 'atan2(By,Bx), degrees from +x toward +y, [-180,180]',

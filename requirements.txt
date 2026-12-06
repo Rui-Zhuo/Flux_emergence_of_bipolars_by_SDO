@@ -1,0 +1,19 @@
+# Analysis environment; optional toolkits may require additional native dependencies.
+numpy>=1.24,<2
+scipy>=1.11,<2
+pandas>=2.1,<3
+matplotlib>=3.8,<4
+astropy>=5.3
+sunpy[map]>=5
+drms
+requests
+pyvista>=0.46,<0.47
+plotly
+Pillow
+opencv-python
+nest_asyncio
+trame
+trame-vtk
+trame-vuetify
+jupyterlab
+ipympl

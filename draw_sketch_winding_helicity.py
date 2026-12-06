@@ -138,7 +138,7 @@ pl.camera.focal_point = (0, 0, 14)
 
 ####################################################################################################
 # Saving figures
-save_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/sketch/compare_winding_helicity/'
+save_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/sketch/compare_winding_helicity/'
 
 if save_or_not == 1:
     if wind_flag == 0:

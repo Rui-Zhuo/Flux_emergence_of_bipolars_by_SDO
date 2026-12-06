@@ -7,8 +7,8 @@ import re
 
 save_or_not = 1
 Br_dir = 'E:/Research/Data/SDO/HMI/SHARP/AR3664/'
-Dop_res_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/HMI_field/Doppler/clean/'
-save_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/HMI_field/Doppler/hist/'
+Dop_res_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/HMI_field/Doppler/clean/'
+save_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/HMI_field/Doppler/hist/'
 
 def find_matched_file(target_dir, timestamp, file_suffix):
     for fn in os.listdir(target_dir):

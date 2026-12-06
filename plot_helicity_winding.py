@@ -1,3 +1,8 @@
+import os
+
+# NASA DONKI access; DEMO_KEY has limited request capacity.
+NASA_API_KEY = os.environ.get("NASA_API_KEY", "DEMO_KEY")
+
 import scipy.io
 import numpy as np
 import pandas as pd
@@ -268,7 +273,7 @@ def plot_figure(date_times, wind, hel, windBraid, helBraid, \
     return
 
 ## Reading data
-file_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/topology/ARTop/run_3/'
+file_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/topology/ARTop/run_3/'
 rate_file = 'raw_series.csv'
 accum_file = 'accum.csv'
 start_time = datetime(2024, 5, 4, 0, 0, 0)
@@ -289,7 +294,7 @@ wind_int, hel_int = accum_vars[:,6], accum_vars[:,7]
 dL_int, dH_int = accum_vars[:,8], accum_vars[:,9]
 
 ## Getting DONKI list
-api_key = 'ogX37BONEfKdzMUIdgO17Nor0rch6vKL4eH0WU1A'
+api_key = NASA_API_KEY
 startDate = '2024-05-04'
 endDate = '2024-05-09'
 noaa_number = 13664

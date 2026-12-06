@@ -193,7 +193,7 @@ def calc_field_gradient(F, xx, yy, zz):
     nan_y = np.full((m, 1, k), np.nan)
     dF_dy = np.concatenate((dF_dy, nan_y), axis=1)
     
-    dF_dz = np.diff(F, axis=2) / np.abs(Delta_z)
+    dF_dz = np.diff(F, axis=2) / Delta_z
     nan_z = np.full((m, n, 1), np.nan)
     dF_dz = np.concatenate((dF_dz, nan_z), axis=2)
 
@@ -229,7 +229,7 @@ def calc_field_divergence(Fx, Fy, Fz,
     nan_y = np.full((m, 1, k), np.nan)
     dFy_dy = np.concatenate((nan_y, dFy_dy), axis=1)
     
-    dFz_dz = np.diff(Fz, axis=2) / np.abs(Delta_z)
+    dFz_dz = np.diff(Fz, axis=2) / Delta_z
     nan_z = np.full((m, n, 1), np.nan)
     dFz_dz = np.concatenate((nan_z, dFz_dz), axis=2)
     

@@ -380,7 +380,7 @@ def report_text(raw_path, clean_path, index, y, auto_selected, correction,
         f"Direction angle mean (deg): {direction['mean_deg']:.12g}",
         f"Direction angle median (deg): {direction['median_deg']:.12g}",
         f"Direction angle 90th percentile (deg): {direction['p90_deg']:.12g}",
-        "Divergence definition: existing backward differences; z denominator = abs(delta_z)",
+        "Divergence definition: existing backward differences; z denominator = delta_z",
         "Divergence units: G/km",
         f"RMS divergence before: {d['before_rms']:.12g}",
         f"RMS divergence after: {d['after_rms']:.12g}",
@@ -462,7 +462,7 @@ def run(*, data_dir, input_file=None, clean_file=None, velocity="0.5", sparse=3,
     if not all(np.all(np.isfinite(component[INTERIOR])) for component in raw + clean):
         raise ValueError("Nonfinite interior magnetic field")
     index = choose_y_index(raw, y, z, y_mm, y_index, auto_z_range_mm)
-    spacing = (x[1] - x[0], y[1] - y[0], abs(z[1] - z[0]))
+    spacing = (x[1] - x[0], y[1] - y[0], (z[1] - z[0]))
     raw_div = divergence(raw, spacing)
     clean_div = divergence(clean, spacing)
     correction = field_correction(raw, clean)

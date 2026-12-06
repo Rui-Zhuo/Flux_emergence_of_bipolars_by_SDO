@@ -7,8 +7,8 @@ import re
 save_or_not = 1
 Br_dir = 'E:/Research/Data/SDO/HMI/SHARP/AR3664/'
 Dop_raw_dir = 'E:/Research/Data/SDO/HMI/SHARP/Dopplergram/'
-Dop_res_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/HMI_field/Doppler/clean/'
-save_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/HMI_field/Doppler/distrib/'
+Dop_res_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/HMI_field/Doppler/clean/'
+save_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/HMI_field/Doppler/distrib/'
 
 def extract_timestamp(Dop_res_fn):
     pattern = r'data_analysisresidual_(\d{8}_\d{6})\.npy'

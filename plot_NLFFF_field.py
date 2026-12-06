@@ -1,7 +1,7 @@
 import pyvista as pv
 import numpy as np
 import pandas as pd
-import pyfits as py
+from astropy.io import fits as py
 import matplotlib.pyplot as plt
 import plotly.graph_objects as go
 from mpl_toolkits.mplot3d import Axes3D
@@ -64,7 +64,7 @@ By_under = np.nan_to_num(By_under, nan=0.0)
 Bz_under = np.nan_to_num(Bz_under, nan=0.0)
 
 ########## Importing magnetic fields upon the photosphere
-save_upper_dir = 'E:/Research/Program/else/NLFFF_opti/sparse_factor=10/'
+save_upper_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/CODE/NLFFF_opti/sparse_factor=10/'
 save_upper_name = 'nonlinearfff.fits'
 
 hdu = py.open(save_upper_dir + save_upper_name)

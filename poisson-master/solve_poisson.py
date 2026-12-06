@@ -6,9 +6,9 @@ import matplotlib.pyplot as plt
 import sys
 import os
 
-utils_path = os.path.dirname('E:/Research/Program/MagneticFluxEmergence/')
+utils_path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.append(utils_path)
-from field_analyse_utils import calc_field_gradient, calc_field_divergence
+from utils_field_analyse import calc_field_gradient, calc_field_divergence
 
 # Reading data from saved files
 Ve = 0.5
@@ -45,7 +45,7 @@ zz = zz.reshape((nx, ny, nz))
 Bx = Bx.reshape((nx, ny, nz))
 By = By.reshape((nx, ny, nz))
 Bz = Bz.reshape((nx, ny, nz))
-div_B = div_B.reshape((nx, ny, nz))
+div_B = calc_field_divergence(Bx, By, Bz, xx, yy, zz)
 
 if sparse_factor == 3: 
     nx_cut, nz_cut = 257, 149

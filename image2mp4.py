@@ -29,7 +29,7 @@ def image2mp4(image_dir, video_path):
     video_writer.release()
     print('Converting completed!')
 
-image_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/HMI_field/Doppler/distrib/'
-video_path = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/HMI_field/Doppler/HMI_Doppler.mp4'
+image_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/HMI_field/Doppler/distrib/'
+video_path = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/HMI_field/Doppler/HMI_Doppler.mp4'
 
 image2mp4(image_dir, video_path)

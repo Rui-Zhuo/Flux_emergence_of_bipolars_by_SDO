@@ -11,7 +11,7 @@ from pathlib import Path
 from scipy.linalg import lstsq
 
 ROOT_DIR = r'E:/Research/Data/SDO/HMI/SHARP/AR3664/'
-SAVE_DIR = r'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/DAVE_result/saveData/'
+SAVE_DIR = r'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/DAVE_result/saveData/'
 DATE_FOLDERS = ['20240504', '20240505', '20240506', '20240507', '20240508', '20240509']
 WINDOW_SIZE = 20
 

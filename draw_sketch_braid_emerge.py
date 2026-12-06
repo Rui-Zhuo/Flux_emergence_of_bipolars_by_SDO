@@ -157,7 +157,7 @@ if plot_scenario == 'ex':
 
 ####################################################################################################
 # Saving figures
-save_dir = 'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/sketch/compare_braid_emerge/'
+save_dir = 'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/sketch/compare_braid_emerge/'
 
 if save_or_not == 1:
     if plot_scenario == 'ex':

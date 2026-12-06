@@ -9,7 +9,7 @@ from types import SimpleNamespace
 
 import numpy as np
 import pandas as pd
-import pyfits as py
+from astropy.io import fits as py
 import pyvista as pv
 
 from utils_field_visualize import (

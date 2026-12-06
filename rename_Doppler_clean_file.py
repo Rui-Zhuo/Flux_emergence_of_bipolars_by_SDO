@@ -7,7 +7,7 @@ def extract_timestamp(fits_fn):
     return f'{match.group(1)}_{match.group(2)}'
 
 folder_raw = r'E:/Research/Data/SDO/HMI/SHARP/Dopplergram/'
-folder_res = r'E:/Research/Work/Flux_emergence_of_bipolars_by_SDO/HMI_field/Doppler/clean/'
+folder_res = r'E:/Research/Project/Flux_emergence_of_bipolars_by_SDO/RESULT/HMI_field/Doppler/clean/'
 
 files_raw = [f for f in os.listdir(folder_raw) 
            if os.path.isfile(os.path.join(folder_raw, f))
