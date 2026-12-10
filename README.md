@@ -1,3 +1,7 @@
+![Three-dimensional emergence of a coherent multiarched magnetic system, with synchronized photospheric radial field](figures/multiarched_emergence.gif)
+
+*Conceptual animation inspired by the article: a single bent magnetic system with unequal arch heights rises through a curved photosphere. The red/blue radial-field patches are computed from the same moving geometry; the inset shows their evolution from above. This is an illustrative, normalized-field model, not an observed magnetogram or an MHD simulation. [Animation method and source](figures/README.md#emergence-animation).*
+
 # Subsurface Magnetic Connectivity in Super Active Region 13664
 
 Research code for studying the sequential emergence and subsurface connectivity of multiple bipolar pairs in NOAA AR 13664 using Solar Dynamics Observatory (SDO) observations. The workflow combines HMI vector magnetograms, helicity and winding diagnostics, coronal nonlinear force-free field (NLFFF) extrapolation, and Solenoidal Kinematic-Stack Reconstruction (SoKS). Together with the synchronized flux evolution of separated subregions, the analysis supports a coherent multiarched magnetic system, including an anti-Hale bipolar pair.
@@ -65,6 +69,7 @@ These are editable research scripts, not a single command-line pipeline. Set pat
 
 | Code | Function |
 | --- | --- |
+| [render_emergence_animation.py](render_emergence_animation.py) | Renders a curved photospheric cutaway and a coherent multiarched system rising through it. It computes the signed radial-field map from the same moving filament geometry and assembles the frames into the README GIF. |
 | [calc_buoyancy_instability.ipynb](calc_buoyancy_instability.ipynb) | Explores magnetic buoyancy diagnostics from reconstructed field volumes. It provides an auxiliary notebook for inspecting instability-related quantities rather than a required SoKS stage. |
 | [calc_field_twisting.py](calc_field_twisting.py) | Loads planar field components and evaluates their rotational structure. It smooths maps and compares magnetic or velocity-field twisting through two-dimensional curl diagnostics. |
 | [cal_series_hf.pro](cal_series_hf.pro) | Computes helicity and energy-flux time series from SHARP Br, Bt, and Bp sequences in IDL. It requires the external solar-analysis routines called in the procedure and a configured HARP input directory. |
