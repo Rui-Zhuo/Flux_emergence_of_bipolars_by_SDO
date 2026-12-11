@@ -1,6 +1,6 @@
 ![Three-dimensional emergence of a coherent multiarched magnetic system, with synchronized photospheric radial field](figures/multiarched_emergence.gif)
 
-*Conceptual animation inspired by the article: a single bent magnetic system with unequal arch heights rises through a curved photosphere. The red/blue radial-field patches are computed from the same moving geometry; the inset shows their evolution from above. This is an illustrative, normalized-field model, not an observed magnetogram or an MHD simulation. [Animation method and source](figures/README.md#emergence-animation).*
+*Conceptual animation inspired by the article: a single bent magnetic system rises through a curved photosphere, with two low left-hand arches and a closely aligned high/low pair on the right. The red/blue radial-field patches are computed from the same moving geometry; the inset shows their evolution from above. This is an illustrative, normalized-field model, not an observed magnetogram or an MHD simulation. [Animation method and source](figures/README.md#emergence-animation).*
 
 # Subsurface Magnetic Connectivity in Super Active Region 13664
 

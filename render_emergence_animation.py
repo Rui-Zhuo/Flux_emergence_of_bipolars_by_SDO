@@ -20,7 +20,11 @@ FRAME_DURATION_MS = 100
 WIDTH, HEIGHT = 1200, 720
 RADIUS = 22.0
 TUBE_WIDTH = 0.24
-LIFT_RANGE = (-2.8, 2.8)
+LIFT_RANGE = (-3.2, 2.4)
+LOW_ARCH_AMPLITUDES = (3.7, 3.85, 3.8)
+UPPER_ARCH_AMPLITUDE = 6.0
+TITLE = ('Multiple Bipolar Pairs: Photospheric Signatures of a Single\n'
+         'Emerging Multi-Arched Magnetic System')
 PREVIEW_ONLY = False
 CMAP = LinearSegmentedColormap.from_list('radial', ['#2365c6', '#fff6e6', '#ce343b'])
 
@@ -29,14 +33,28 @@ def surface(x, y):
     return np.sqrt(RADIUS**2-x*x-y*y)-RADIUS
 
 
-def geometry(lift):
+def geometry(lift, upper=False):
+    # Two low arches feed two closely aligned right-hand bundle branches.
+    # A branch represents a family of field lines, not a split field line.
     t = np.linspace(0, 1, 520)
-    knots = np.linspace(0, 1, 9)
-    x = CubicSpline(knots, [-4.5,-3.8,-2.0,-0.8,1.0,0.3,2.4,3.9,4.5])(t)
-    y = CubicSpline(knots, [-0.6,1.0,0.3,-1.4,-0.7,1.5,1.1,-0.7,0.0])(t)
-    amplitude = CubicSpline([0,.125,.375,.625,.875,1], [4,4.9,3.6,5.6,4.2,4])(t)
-    h = -3.5 + amplitude*np.sin(4*np.pi*t)**2 + lift
+    knots = np.linspace(0, 1, 7)
+    x = CubicSpline(knots, [-4.5,-3.6,-2.5,-1.2,0.2,2.5,4.5])(t)
+    y = CubicSpline(knots, [-0.6,0.9,0.2,-1.1,-0.5,1.0,0.1])(t)
+    arch = np.minimum((t*3).astype(int), 2)
+    local = t*3-arch
+    amplitude = np.asarray(LOW_ARCH_AMPLITUDES)[arch]
+    if upper:
+        amplitude = np.where(arch==2, UPPER_ARCH_AMPLITUDE, amplitude)
+        y = y + np.where(arch==2, .28*np.sin(np.pi*local)**2, 0)
+    h = -3.5 + amplitude*np.sin(np.pi*local)**2 + lift
     return np.column_stack((x, y, surface(x,y)+h))
+
+
+def system_radial_field(lift, x, y):
+    # Equal branch fluxes sum into the common trunk. Both closed paths use
+    # the same deep return; their weighted sum remains solenoidal.
+    return .5*(radial_field(geometry(lift), x, y) +
+               radial_field(geometry(lift, upper=True), x, y))
 
 
 def radial_field(curve, x, y):
@@ -61,14 +79,14 @@ def radial_field(curve, x, y):
 
 def frame(lift, progress, scale):
     fig = plt.figure(figsize=(WIDTH/100,HEIGHT/100),dpi=100,facecolor='#f8f7f3')
-    fig.text(.045,.93,'ONE SYSTEM, MULTIPLE EMERGING ARCHES',fontsize=21,weight='bold',color='#173b48')
-    fig.text(.045,.89,'Subsurface connectivity in AR 13664  /  a conceptual emergence sequence',fontsize=12,color='#60777b')
+    fig.text(.045,.965,TITLE,fontsize=20,weight='bold',color='#173b48',va='top',linespacing=1.25)
+    fig.text(.045,.855,'Subsurface connectivity in AR 13664  /  a conceptual emergence sequence',fontsize=12,color='#60777b')
     ax = fig.add_axes([-.075,.10,.82,.83],projection='3d',computed_zorder=False)
     ax.set_facecolor('#f8f7f3')
     xx,yy = np.meshgrid(np.linspace(-5.7,5.7,82),np.linspace(-3.3,3.3,51))
     zz = surface(xx,yy)
     curve = geometry(lift)
-    br = radial_field(curve,xx,yy)/scale
+    br = system_radial_field(lift,xx,yy)/scale
     # Curved cutaway of the upper convection zone.
     for fixed,axis in [(-3.3,'y'),(5.7,'x')]:
         q=np.linspace(-5.7,5.7,60) if axis=='y' else np.linspace(-3.3,3.3,40)
@@ -83,16 +101,18 @@ def frame(lift, progress, scale):
     for depth in [-5,-3.4,-1.7,0]:
         x=np.linspace(-5.7,5.7,100); y=np.full_like(x,-3.3)
         ax.plot(x,y,surface(x,y)+depth,color='#cbb99b',lw=.7,alpha=.6,zorder=2)
-    # Bundled strands follow one continuous axis with a gently varying frame.
-    tangent=np.gradient(curve,axis=0); tangent/=np.linalg.norm(tangent,axis=1)[:,None]
-    normal=np.cross(tangent,np.array([0,0,1])); normal/=np.maximum(np.linalg.norm(normal,axis=1)[:,None],1e-10)
-    binormal=np.cross(tangent,normal)
-    for phase in np.linspace(0,2*np.pi,9,endpoint=False):
-        strand=curve+.16*(np.cos(phase)*normal+np.sin(phase)*binormal)
-        above=strand[:,2]>=surface(strand[:,0],strand[:,1])
-        for mask,color,zorder,lw in [(~above,'#bb822b',3,1.7),(above,'#087e91',7,2.0)]:
-            xyz=strand.copy(); xyz[~mask]=np.nan
-            ax.plot(*xyz.T,color=color,lw=lw,alpha=.95,zorder=zorder)
+    # Show the shared trunk once and resolve the two right-hand branches.
+    for curve, strand_count in [(geometry(lift), 9),
+                                 (geometry(lift, upper=True)[346:], 7)]:
+        tangent=np.gradient(curve,axis=0); tangent/=np.linalg.norm(tangent,axis=1)[:,None]
+        normal=np.cross(tangent,np.array([0,0,1])); normal/=np.maximum(np.linalg.norm(normal,axis=1)[:,None],1e-10)
+        binormal=np.cross(tangent,normal)
+        for phase in np.linspace(0,2*np.pi,strand_count,endpoint=False):
+            strand=curve+.16*(np.cos(phase)*normal+np.sin(phase)*binormal)
+            above=strand[:,2]>=surface(strand[:,0],strand[:,1])
+            for mask,color,zorder,lw in [(~above,'#bb822b',3,1.7),(above,'#087e91',7,2.0)]:
+                xyz=strand.copy(); xyz[~mask]=np.nan
+                ax.plot(*xyz.T,color=color,lw=lw,alpha=.95,zorder=zorder)
     colors=CMAP(Normalize(-1,1)(br))
     colors[...,3]=.22+.76*np.clip(np.abs(br)*2,0,1)
     ax.plot_surface(xx,yy,zz,facecolors=colors,rstride=1,cstride=1,shade=False,linewidth=0,antialiased=False,zorder=5)
@@ -129,9 +149,9 @@ def main():
     dest=OUTPUT_DIR/'multiarched_emergence.gif'
     if dest.exists() and not OVERWRITE_OUTPUT: raise FileExistsError(dest)
     xx,yy=np.meshgrid(np.linspace(-5.7,5.7,82),np.linspace(-3.3,3.3,51))
-    scale=max(np.max(np.abs(radial_field(geometry(lift),xx,yy))) for lift in np.linspace(*LIFT_RANGE,12))
+    scale=max(np.max(np.abs(system_radial_field(lift,xx,yy))) for lift in np.linspace(*LIFT_RANGE,12))
     if PREVIEW_ONLY:
-        frame(1.8,.82,scale).save(OUTPUT_DIR/'multiarched_emergence_preview.png'); return
+        frame(LIFT_RANGE[1],1.0,scale).save(OUTPUT_DIR/'multiarched_emergence_preview.png'); return
     images=[]
     for i in range(FRAME_COUNT):
         progress=i/(FRAME_COUNT-1)
